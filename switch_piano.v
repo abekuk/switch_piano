@@ -117,12 +117,12 @@ module switch_piano (CLOCK_50, SW, KEY,
         .AUD_XCK(AUD_XCK)
     );
 
-    Audio_and_Video_Config audio_config (
+    avconf audio_config (
         .CLOCK_50(CLOCK_50),
         .reset(reset),
 
-        .I2C_SDAT(FPGA_I2C_SDAT),
-        .I2C_SCLK(FPGA_I2C_SCLK)
+        .FPGA_I2C_SCLK(FPGA_I2C_SCLK),
+        .FPGA_I2C_SDAT(FPGA_I2C_SDAT)
     );
 endmodule
 
