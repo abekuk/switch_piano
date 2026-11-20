@@ -1,9 +1,9 @@
 `timescale 1ns/1ps
 
-module tb_keyboard_synth;
+module testbench;
 
 reg CLOCK_50;
-reg [9:0] SW;
+reg [7:0] SW;
 reg [3:0] KEY;
 reg AUD_ADCDAT;
 
@@ -15,7 +15,7 @@ wire AUD_XCK;
 wire FPGA_I2C_SCLK;
 wire FPGA_I2C_SDAT;
 
-keyboard_synth dut (
+switch_piano dut (
     .CLOCK_50(CLOCK_50),
     .SW(SW),
     .KEY(KEY),
@@ -33,7 +33,7 @@ always #10 CLOCK_50 = ~CLOCK_50;
 
 initial begin
     CLOCK_50 = 0;
-    SW = 10'b0000000000;
+    SW = 8'b00000000;
     KEY = 4'b1110;
     AUD_ADCDAT = 0;
 
@@ -44,43 +44,43 @@ initial begin
     #1000;
 
     // C4
-    SW = 10'b0000000001;
+    SW = 8'b00000001;
     #4000000;
 
     // D4
-    SW = 10'b0000000010;
+    SW = 8'b00000010;
     #4000000;
 
     // E4
-    SW = 10'b0000000100;
+    SW = 8'b00000100;
     #4000000;
 
     // F4
-    SW = 10'b0000001000;
+    SW = 8'b00001000;
     #4000000;
 
     // G4
-    SW = 10'b0000010000;
+    SW = 8'b00010000;
     #4000000;
 
     // A4
-    SW = 10'b0000100000;
+    SW = 8'b00100000;
     #4000000;
 
     // B4
-    SW = 10'b0001000000;
+    SW = 8'b01000000;
     #4000000;
 
     // C5
-    SW = 10'b0010000000;
+    SW = 8'b10000000;
     #4000000;
 
     // Multiple keys pressed
-    SW = 10'b0010010001;
+    SW = 8'b10010001;
     #4000000;
 
     // No key pressed
-    SW = 10'b0000000000;
+    SW = 8'b00000000;
     #1000;
 
     $stop;
