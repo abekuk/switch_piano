@@ -1,0 +1,20 @@
+Fitter Status : Successful - Fri Nov 20 14:03:52 2026
+Quartus Prime Version : 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+Revision Name : switch_piano
+Top-level Entity Name : switch_piano
+Family : Cyclone V
+Device : 5CSEMA5F31C6
+Timing Models : Final
+Logic utilization (in ALMs) : 182 / 32,070 ( < 1 % )
+Total registers : 222
+Total pins : 21 / 457 ( 5 % )
+Total virtual pins : 0
+Total block memory bits : 8,192 / 4,065,280 ( < 1 % )
+Total RAM Blocks : 2 / 397 ( < 1 % )
+Total DSP Blocks : 0 / 87 ( 0 % )
+Total HSSI RX PCSs : 0
+Total HSSI PMA RX Deserializers : 0
+Total HSSI TX PCSs : 0
+Total HSSI PMA TX Serializers : 0
+Total PLLs : 1 / 6 ( 17 % )
+Total DLLs : 0 / 4 ( 0 % )
