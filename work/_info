@@ -9,7 +9,7 @@ z2
 cModel Technology
 Z0 dC:/intelFPGA_lite/18.1/switch-piano
 vAltera_UP_Audio_Bit_Counter
-Z1 !s110 1795203075
+Z1 !s110 1795203685
 !i10b 1
 !s100 db?CWo7PG]BXS]KEQOXm<2
 IOzk[Zj`c=NUm]jZ`hVC8P1
@@ -23,9 +23,9 @@ Z5 OV;L;10.5b;63
 r1
 !s85 0
 31
-Z6 !s108 1795203075.000000
-Z7 !s107 avconf/avconf.v|avconf/I2C_Controller.v|Audio_Controller/Audio_Controller.v|Audio_Controller/Audio_Clock.v|Audio_Controller/Altera_UP_SYNC_FIFO.v|Audio_Controller/Altera_UP_Clock_Edge.v|Audio_Controller/Altera_UP_Audio_Out_Serializer.v|Audio_Controller/Altera_UP_Audio_In_Deserializer.v|Audio_Controller/Altera_UP_Audio_Bit_Counter.v|tb_switch_piano.v|switch_piano.v|
-Z8 !s90 -reportprogress|300|switch_piano.v|tb_switch_piano.v|Audio_Controller/Altera_UP_Audio_Bit_Counter.v|Audio_Controller/Altera_UP_Audio_In_Deserializer.v|Audio_Controller/Altera_UP_Audio_Out_Serializer.v|Audio_Controller/Altera_UP_Clock_Edge.v|Audio_Controller/Altera_UP_SYNC_FIFO.v|Audio_Controller/Audio_Clock.v|Audio_Controller/Audio_Controller.v|avconf/I2C_Controller.v|avconf/avconf.v|
+Z6 !s108 1795203685.000000
+Z7 !s107 avconf/avconf.v|avconf/I2C_Controller.v|Audio_Controller/Audio_Controller.v|Audio_Controller/Audio_Clock.v|Audio_Controller/Altera_UP_SYNC_FIFO.v|Audio_Controller/Altera_UP_Clock_Edge.v|Audio_Controller/Altera_UP_Audio_Out_Serializer.v|Audio_Controller/Altera_UP_Audio_In_Deserializer.v|Audio_Controller/Altera_UP_Audio_Bit_Counter.v|testbench.v|switch_piano.v|
+Z8 !s90 -reportprogress|300|switch_piano.v|testbench.v|Audio_Controller/Altera_UP_Audio_Bit_Counter.v|Audio_Controller/Altera_UP_Audio_In_Deserializer.v|Audio_Controller/Altera_UP_Audio_Out_Serializer.v|Audio_Controller/Altera_UP_Clock_Edge.v|Audio_Controller/Altera_UP_SYNC_FIFO.v|Audio_Controller/Audio_Clock.v|Audio_Controller/Audio_Controller.v|avconf/I2C_Controller.v|avconf/avconf.v|
 !i113 1
 Z9 tCvgOpt 0
 n@altera_@u@p_@audio_@bit_@counter
@@ -237,7 +237,7 @@ R8
 !i113 1
 R9
 vtb_switch_piano
-R1
+!s110 1795203075
 !i10b 1
 !s100 Z6EZX57Ya^A@M<?;R5mal0
 I6`I60bKTdYLH7@ejZ1h[Z0
@@ -246,6 +246,26 @@ R0
 w1795201839
 8tb_switch_piano.v
 Ftb_switch_piano.v
+L0 3
+R5
+r1
+!s85 0
+31
+!s108 1795203075.000000
+!s107 avconf/avconf.v|avconf/I2C_Controller.v|Audio_Controller/Audio_Controller.v|Audio_Controller/Audio_Clock.v|Audio_Controller/Altera_UP_SYNC_FIFO.v|Audio_Controller/Altera_UP_Clock_Edge.v|Audio_Controller/Altera_UP_Audio_Out_Serializer.v|Audio_Controller/Altera_UP_Audio_In_Deserializer.v|Audio_Controller/Altera_UP_Audio_Bit_Counter.v|tb_switch_piano.v|switch_piano.v|
+!s90 -reportprogress|300|switch_piano.v|tb_switch_piano.v|Audio_Controller/Altera_UP_Audio_Bit_Counter.v|Audio_Controller/Altera_UP_Audio_In_Deserializer.v|Audio_Controller/Altera_UP_Audio_Out_Serializer.v|Audio_Controller/Altera_UP_Clock_Edge.v|Audio_Controller/Altera_UP_SYNC_FIFO.v|Audio_Controller/Audio_Clock.v|Audio_Controller/Audio_Controller.v|avconf/I2C_Controller.v|avconf/avconf.v|
+!i113 1
+R9
+vtestbench
+R1
+!i10b 1
+!s100 =7Z<UMUdN9Bae5AGgQz5F1
+I9CSCMR@@D^ODd:IR_DQPC1
+R2
+R0
+w1795203246
+8testbench.v
+Ftestbench.v
 L0 3
 R5
 r1
