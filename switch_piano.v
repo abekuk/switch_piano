@@ -1,11 +1,12 @@
 
-module synth_keys (CLOCK_50, SW, KEY,
+module switch_piano (CLOCK_50, SW, KEY,
                    AUD_ADCDAT, AUD_BCLK, AUD_ADCLRCK,
                    AUD_DACLRCK, AUD_DACDAT, AUD_XCK,
                    FPGA_I2C_SCLK, FPGA_I2C_SDAT,
                    VGA_CLK, VGA_HS, VGA_VS,
                    VGA_BLANK_N, VGA_SYNC_N,
-                   VGA_R, VGA_G, VGA_B);
+                   VGA_R, VGA_G, VGA_B,
+                   HEX0, HEX1);
 
     input CLOCK_50;
     input [7:0] SW;
@@ -23,6 +24,8 @@ module synth_keys (CLOCK_50, SW, KEY,
     output VGA_CLK, VGA_HS, VGA_VS;
     output VGA_BLANK_N, VGA_SYNC_N;
     output [7:0] VGA_R, VGA_G, VGA_B;
+
+    output [6:0] HEX0, HEX1;
 
     wire reset;
     wire valid, restart;
@@ -60,6 +63,8 @@ module synth_keys (CLOCK_50, SW, KEY,
     assign reset = ~KEY[3];
 
     note_selector NS (SW, note, valid);
+
+    hex_display HD (note, valid, HEX1, HEX0);
 
     note_register NR (CLOCK_50, reset,
                       note, valid, held_note);
@@ -876,3 +881,35 @@ module vga_renderer (x, y, visible,
 endmodule
 
 
+
+module hex_display (note, valid, HEX1, HEX0);
+
+    input [2:0] note;
+    input valid;
+    output reg [6:0] HEX1, HEX0;
+
+    always @(*)
+        if (!valid) begin
+            HEX1 = 7'b1111111;
+            HEX0 = 7'b1111111;
+        end
+        else begin
+            case (note)
+                3'd0: HEX1 = 7'b1000110;
+                3'd1: HEX1 = 7'b0100001;
+                3'd2: HEX1 = 7'b0000110;
+                3'd3: HEX1 = 7'b0001110;
+                3'd4: HEX1 = 7'b1000010;
+                3'd5: HEX1 = 7'b0001000;
+                3'd6: HEX1 = 7'b0000011;
+                3'd7: HEX1 = 7'b1000110;
+                default: HEX1 = 7'b1111111;
+            endcase
+
+            if (note == 3'd7)
+                HEX0 = 7'b0010010;
+            else
+                HEX0 = 7'b0011001;
+        end
+
+endmodule

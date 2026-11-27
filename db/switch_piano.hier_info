@@ -16,9 +16,9 @@ AUD_ADCDAT => AUD_ADCDAT.IN1
 AUD_BCLK <> Audio_Controller:audio.AUD_BCLK
 AUD_ADCLRCK <> Audio_Controller:audio.AUD_ADCLRCK
 AUD_DACLRCK <> Audio_Controller:audio.AUD_DACLRCK
-AUD_DACDAT <= Audio_Controller:audio.AUD_DACDAT
-AUD_XCK <= Audio_Controller:audio.AUD_XCK
-FPGA_I2C_SCLK <= avconf:audio_config.FPGA_I2C_SCLK
+AUD_DACDAT << Audio_Controller:audio.AUD_DACDAT
+AUD_XCK << Audio_Controller:audio.AUD_XCK
+FPGA_I2C_SCLK << avconf:audio_config.FPGA_I2C_SCLK
 FPGA_I2C_SDAT <> avconf:audio_config.FPGA_I2C_SDAT
 
 

@@ -1,5 +1,5 @@
 Flow report for switch_piano
-Fri Nov 20 14:04:31 2026
+Fri Nov 20 14:52:30 2026
 Quartus Prime Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition
 
 
@@ -40,7 +40,7 @@ refer to the applicable agreement for further details.
 +-------------------------------------------------------------------------------+
 ; Flow Summary                                                                  ;
 +---------------------------------+---------------------------------------------+
-; Flow Status                     ; Successful - Fri Nov 20 14:04:14 2026       ;
+; Flow Status                     ; Successful - Fri Nov 20 14:52:16 2026       ;
 ; Quartus Prime Version           ; 18.1.0 Build 625 09/12/2018 SJ Lite Edition ;
 ; Revision Name                   ; switch_piano                                ;
 ; Top-level Entity Name           ; switch_piano                                ;
@@ -67,20 +67,23 @@ refer to the applicable agreement for further details.
 +-------------------+---------------------+
 ; Option            ; Setting             ;
 +-------------------+---------------------+
-; Start date & time ; 11/20/2026 14:01:04 ;
+; Start date & time ; 11/20/2026 14:49:47 ;
 ; Main task         ; Compilation         ;
 ; Revision Name     ; switch_piano        ;
 +-------------------+---------------------+
 
 
-+---------------------------------------------------------------------------------------------------+
-; Flow Non-Default Global Settings                                                                  ;
-+--------------------------+-----------------------------+---------------+-------------+------------+
-; Assignment Name          ; Value                       ; Default Value ; Entity Name ; Section Id ;
-+--------------------------+-----------------------------+---------------+-------------+------------+
-; COMPILER_SIGNATURE_ID    ; 91762753557.179520126323428 ; --            ; --          ; --         ;
-; PROJECT_OUTPUT_DIRECTORY ; output_files                ; --            ; --          ; --         ;
-+--------------------------+-----------------------------+---------------+-------------+------------+
++-------------------------------------------------------------------------------------------------------------------------+
+; Flow Non-Default Global Settings                                                                                        ;
++-------------------------------------+----------------------------------------+---------------+-------------+------------+
+; Assignment Name                     ; Value                                  ; Default Value ; Entity Name ; Section Id ;
++-------------------------------------+----------------------------------------+---------------+-------------+------------+
+; COMPILER_SIGNATURE_ID               ; 91762753557.179520418717988            ; --            ; --          ; --         ;
+; PARTITION_COLOR                     ; -- (Not supported for targeted family) ; --            ; --          ; Top        ;
+; PARTITION_FITTER_PRESERVATION_LEVEL ; -- (Not supported for targeted family) ; --            ; --          ; Top        ;
+; PARTITION_NETLIST_TYPE              ; -- (Not supported for targeted family) ; --            ; --          ; Top        ;
+; PROJECT_OUTPUT_DIRECTORY            ; output_files                           ; --            ; --          ; --         ;
++-------------------------------------+----------------------------------------+---------------+-------------+------------+
 
 
 +--------------------------------------------------------------------------------------------------------------------------+
@@ -88,11 +91,11 @@ refer to the applicable agreement for further details.
 +----------------------+--------------+-------------------------+---------------------+------------------------------------+
 ; Module Name          ; Elapsed Time ; Average Processors Used ; Peak Virtual Memory ; Total CPU Time (on all processors) ;
 +----------------------+--------------+-------------------------+---------------------+------------------------------------+
-; Analysis & Synthesis ; 00:00:41     ; 1.0                     ; 4942 MB             ; 00:00:53                           ;
-; Fitter               ; 00:02:06     ; 1.1                     ; 8005 MB             ; 00:09:02                           ;
-; Assembler            ; 00:00:19     ; 1.0                     ; 4838 MB             ; 00:00:13                           ;
-; Timing Analyzer      ; 00:00:16     ; 1.6                     ; 5335 MB             ; 00:00:16                           ;
-; Total                ; 00:03:22     ; --                      ; --                  ; 00:10:24                           ;
+; Analysis & Synthesis ; 00:00:22     ; 1.0                     ; 4928 MB             ; 00:00:48                           ;
+; Fitter               ; 00:01:50     ; 1.1                     ; 7986 MB             ; 00:08:41                           ;
+; Assembler            ; 00:00:13     ; 1.0                     ; 4836 MB             ; 00:00:13                           ;
+; Timing Analyzer      ; 00:00:13     ; 1.6                     ; 5335 MB             ; 00:00:14                           ;
+; Total                ; 00:02:38     ; --                      ; --                  ; 00:09:56                           ;
 +----------------------+--------------+-------------------------+---------------------+------------------------------------+
 
 

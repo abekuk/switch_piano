@@ -8,26 +8,126 @@ z2
 !i10f 100
 cModel Technology
 Z0 dC:/intelFPGA_lite/18.1/switch-piano
-vAltera_UP_Audio_Bit_Counter
-Z1 !s110 1795203685
+vadsr_counter
+Z1 !s110 1795751725
 !i10b 1
-!s100 db?CWo7PG]BXS]KEQOXm<2
-IOzk[Zj`c=NUm]jZ`hVC8P1
+!s100 MZGO527n:R;QD=7k1OdJ40
+ImG01CTX61NS>8JYZY8BcT2
 Z2 VDg1SIo80bB@j0V0VzS_@n1
 R0
-Z3 w1795201016
-8Audio_Controller/Altera_UP_Audio_Bit_Counter.v
-FAudio_Controller/Altera_UP_Audio_Bit_Counter.v
-Z4 L0 11
-Z5 OV;L;10.5b;63
+Z3 w1795750790
+Z4 8switch_piano.v
+Z5 Fswitch_piano.v
+L0 396
+Z6 OV;L;10.5b;63
 r1
 !s85 0
 31
-Z6 !s108 1795203685.000000
-Z7 !s107 avconf/avconf.v|avconf/I2C_Controller.v|Audio_Controller/Audio_Controller.v|Audio_Controller/Audio_Clock.v|Audio_Controller/Altera_UP_SYNC_FIFO.v|Audio_Controller/Altera_UP_Clock_Edge.v|Audio_Controller/Altera_UP_Audio_Out_Serializer.v|Audio_Controller/Altera_UP_Audio_In_Deserializer.v|Audio_Controller/Altera_UP_Audio_Bit_Counter.v|testbench.v|switch_piano.v|
-Z8 !s90 -reportprogress|300|switch_piano.v|testbench.v|Audio_Controller/Altera_UP_Audio_Bit_Counter.v|Audio_Controller/Altera_UP_Audio_In_Deserializer.v|Audio_Controller/Altera_UP_Audio_Out_Serializer.v|Audio_Controller/Altera_UP_Clock_Edge.v|Audio_Controller/Altera_UP_SYNC_FIFO.v|Audio_Controller/Audio_Clock.v|Audio_Controller/Audio_Controller.v|avconf/I2C_Controller.v|avconf/avconf.v|
+Z7 !s108 1795751725.000000
+Z8 !s107 avconf/avconf.v|avconf/I2C_Controller.v|Audio_Controller/Audio_Controller.v|Audio_Controller/Audio_Clock.v|Audio_Controller/Altera_UP_SYNC_FIFO.v|Audio_Controller/Altera_UP_Clock_Edge.v|Audio_Controller/Altera_UP_Audio_Out_Serializer.v|Audio_Controller/Altera_UP_Audio_In_Deserializer.v|Audio_Controller/Altera_UP_Audio_Bit_Counter.v|testbench.v|switch_piano.v|
+Z9 !s90 -reportprogress|300|switch_piano.v|testbench.v|Audio_Controller/Altera_UP_Audio_Bit_Counter.v|Audio_Controller/Altera_UP_Audio_In_Deserializer.v|Audio_Controller/Altera_UP_Audio_Out_Serializer.v|Audio_Controller/Altera_UP_Clock_Edge.v|Audio_Controller/Altera_UP_SYNC_FIFO.v|Audio_Controller/Audio_Clock.v|Audio_Controller/Audio_Controller.v|avconf/I2C_Controller.v|avconf/avconf.v|
 !i113 1
-Z9 tCvgOpt 0
+Z10 tCvgOpt 0
+vadsr_fsm
+R1
+!i10b 1
+!s100 dF@F8fEzYkFL]Zl^mbKQU0
+IlA58S?Tz<I>L^kRW^ZdOl1
+R2
+R0
+R3
+R4
+R5
+L0 414
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R10
+vadsr_registers
+R1
+!i10b 1
+!s100 _ZhI=Z;@SiB3@<VMeP0n81
+I;b:^ZjcifXM5F_zL7:<S=1
+R2
+R0
+R3
+R4
+R5
+L0 352
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R10
+vadsr_renderer
+R1
+!i10b 1
+!s100 hifG[@;3INf9Pel=;CcPA0
+IbX8Cz92YEYR05>9OOS?Vk2
+R2
+R0
+R3
+R4
+R5
+L0 702
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R10
+vadsr_selector
+R1
+!i10b 1
+!s100 oIm>BGgjXfdY01Nf`88C=2
+I?44<ZaGGIfOHKO5WPk`Vg2
+R2
+R0
+R3
+R4
+R5
+L0 337
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R10
+vAltera_UP_Audio_Bit_Counter
+R1
+!i10b 1
+!s100 db?CWo7PG]BXS]KEQOXm<2
+IOzk[Zj`c=NUm]jZ`hVC8P1
+R2
+R0
+Z11 w1795201016
+8Audio_Controller/Altera_UP_Audio_Bit_Counter.v
+FAudio_Controller/Altera_UP_Audio_Bit_Counter.v
+Z12 L0 11
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R10
 n@altera_@u@p_@audio_@bit_@counter
 vAltera_UP_Audio_In_Deserializer
 R1
@@ -36,19 +136,19 @@ R1
 I=^TE>Vnm5l=:AdZ@RE8C^1
 R2
 R0
-R3
+R11
 8Audio_Controller/Altera_UP_Audio_In_Deserializer.v
 FAudio_Controller/Altera_UP_Audio_In_Deserializer.v
 L0 9
-R5
+R6
 r1
 !s85 0
 31
-R6
 R7
 R8
-!i113 1
 R9
+!i113 1
+R10
 n@altera_@u@p_@audio_@in_@deserializer
 vAltera_UP_Audio_Out_Serializer
 R1
@@ -57,19 +157,19 @@ R1
 IB:[OPBZ9:HDa1Pe[f<NE30
 R2
 R0
-R3
+R11
 8Audio_Controller/Altera_UP_Audio_Out_Serializer.v
 FAudio_Controller/Altera_UP_Audio_Out_Serializer.v
 L0 9
-R5
+R6
 r1
 !s85 0
 31
-R6
 R7
 R8
-!i113 1
 R9
+!i113 1
+R10
 n@altera_@u@p_@audio_@out_@serializer
 vAltera_UP_Clock_Edge
 R1
@@ -78,19 +178,19 @@ R1
 IC3I8kX6<]b4cOUd4ZEg_M3
 R2
 R0
-R3
+R11
 8Audio_Controller/Altera_UP_Clock_Edge.v
 FAudio_Controller/Altera_UP_Clock_Edge.v
 L0 10
-R5
+R6
 r1
 !s85 0
 31
-R6
 R7
 R8
-!i113 1
 R9
+!i113 1
+R10
 n@altera_@u@p_@clock_@edge
 vAltera_UP_SYNC_FIFO
 R1
@@ -99,20 +199,60 @@ R1
 I2^LXMi[9h9iB0kj`Uc`][2
 R2
 R0
-R3
+R11
 8Audio_Controller/Altera_UP_SYNC_FIFO.v
 FAudio_Controller/Altera_UP_SYNC_FIFO.v
 L0 9
-R5
+R6
 r1
 !s85 0
 31
-R6
 R7
 R8
-!i113 1
 R9
+!i113 1
+R10
 n@altera_@u@p_@s@y@n@c_@f@i@f@o
+vamplitude_mux
+R1
+!i10b 1
+!s100 UbOAUi0QmS@TRkV23_z^K3
+ILn95Nl[`c0TZB=R<YlkHK2
+R2
+R0
+R3
+R4
+R5
+L0 528
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R10
+vamplitude_scaler
+R1
+!i10b 1
+!s100 fCMg09Si;<8eMIcT>ek2P1
+I4MC[J?<=J`>Z[AmPEaPQP2
+R2
+R0
+R3
+R4
+R5
+L0 518
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R10
 vAudio_Clock
 R1
 !i10b 1
@@ -120,19 +260,19 @@ R1
 I;KSAKde<=44X]7QPjF9aS1
 R2
 R0
-R3
+R11
 8Audio_Controller/Audio_Clock.v
 FAudio_Controller/Audio_Clock.v
 L0 39
-R5
+R6
 r1
 !s85 0
 31
-R6
 R7
 R8
-!i113 1
 R9
+!i113 1
+R10
 n@audio_@clock
 vAudio_Controller
 R1
@@ -141,20 +281,40 @@ R1
 IIYOz<=bPFS_Ae9ac;zG@A1
 R2
 R0
-R3
+R11
 8Audio_Controller/Audio_Controller.v
 FAudio_Controller/Audio_Controller.v
-R4
-R5
+R12
+R6
 r1
 !s85 0
 31
-R6
 R7
 R8
-!i113 1
 R9
+!i113 1
+R10
 n@audio_@controller
+vaudio_sync
+R1
+!i10b 1
+!s100 2II<4IWaMfVFh`Vg]jj8o3
+Ibc3lbQF@]1DjmH6a<PnIT3
+R2
+R0
+R3
+R4
+R5
+L0 543
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R10
 vavconf
 R1
 !i10b 1
@@ -166,15 +326,95 @@ w1795202699
 8avconf/avconf.v
 Favconf/avconf.v
 L0 1
-R5
+R6
 r1
 !s85 0
 31
-R6
 R7
 R8
-!i113 1
 R9
+!i113 1
+R10
+vbutton_controller
+R1
+!i10b 1
+!s100 6TIK9^ICAg1<`iXMP?aX01
+IL25RCGKl;VEe?NGKL7G;g2
+R2
+R0
+R3
+R4
+R5
+L0 296
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R10
+vfrequency_comparator
+R1
+!i10b 1
+!s100 FS;7>oGJg[1TJNLI^Eg8`1
+I=0@<aYJ]ll^XziVl[O;J51
+R2
+R0
+R3
+R4
+R5
+L0 272
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R10
+vfrequency_counter
+R1
+!i10b 1
+!s100 g0e`[>Y6GJ4>IIF3R@=571
+IfNeaI`0[A`5?SYA[AD:ZH1
+R2
+R0
+R3
+R4
+R5
+L0 257
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R10
+vhex_display
+R1
+!i10b 1
+!s100 G<hLPaLoM1m72iZNa=Qm^2
+Im3W<[SSLnYM8OO=8GD]6i1
+R2
+R0
+R3
+R4
+R5
+L0 885
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R10
 vI2C_Controller
 R1
 !i10b 1
@@ -186,56 +426,156 @@ w1795201091
 8avconf/I2C_Controller.v
 Favconf/I2C_Controller.v
 L0 43
-R5
+R6
 r1
 !s85 0
 31
-R6
 R7
 R8
-!i113 1
 R9
+!i113 1
+R10
 n@i2@c_@controller
+vnote_detector
+R1
+!i10b 1
+!s100 ]NAOKCRBh98OK5L]Y_Ff;0
+I0J;U<V`:RE1OZfROH<5j42
+R2
+R0
+R3
+R4
+R5
+L0 230
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R10
+vnote_register
+R1
+!i10b 1
+!s100 m?TGm^lQ]TeQObK9k:chz3
+I=S3<Tb>=@5lVIS[L>hJLV2
+R2
+R0
+R3
+R4
+R5
+L0 193
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R10
+vnote_rom
+R1
+!i10b 1
+!s100 O@CGa:k3TE=KbocZTP>db2
+IFWT[2oK8Q@:HcDS1oOzDS2
+R2
+R0
+R3
+R4
+R5
+L0 209
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R10
 vnote_selector
 R1
 !i10b 1
-!s100 O3DY841i@K=VeRSfNeQNO0
-IYI915UZEdlOdA:2=MlT[82
+!s100 <1]ZmQ9Tn[LL:1IEH2OBc1
+I?1kBV9@F9`mQPILD0lSD23
 R2
 R0
-Z10 w1795201235
-Z11 8switch_piano.v
-Z12 Fswitch_piano.v
-L0 129
+R3
+R4
 R5
+L0 172
+R6
 r1
 !s85 0
 31
-R6
 R7
 R8
-!i113 1
 R9
+!i113 1
+R10
+vparameter_renderer
+R1
+!i10b 1
+!s100 IPD@]8fQM[ZL3LPPVmY1U0
+I7WIdeA@>fT[[;EQ2FHO5]3
+R2
+R0
+R3
+R4
+R5
+L0 783
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R10
 vswitch_piano
 R1
 !i10b 1
-!s100 TX=[iLikUL0YdH3_l0KF80
-IejUFBZHIS_i:Ll;n8@e6H3
+!s100 dAbS8ed1X;6jNI<KIKMFR3
+IP]?[CG>JjNEcf]S=l4J;B2
 R2
 R0
-R10
-R11
-R12
-L0 1
+R3
+R4
 R5
+L0 2
+R6
 r1
 !s85 0
 31
-R6
 R7
 R8
-!i113 1
 R9
+!i113 1
+R10
+vt_flip_flop
+R1
+!i10b 1
+!s100 cUJ7aQAV;WkKL79F]IBhI0
+IP49QWI`F@WeWX9A6dL<3]3
+R2
+R0
+R3
+R4
+R5
+L0 282
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R10
 vtb_switch_piano
 !s110 1795203075
 !i10b 1
@@ -247,7 +587,7 @@ w1795201839
 8tb_switch_piano.v
 Ftb_switch_piano.v
 L0 3
-R5
+R6
 r1
 !s85 0
 31
@@ -255,24 +595,144 @@ r1
 !s107 avconf/avconf.v|avconf/I2C_Controller.v|Audio_Controller/Audio_Controller.v|Audio_Controller/Audio_Clock.v|Audio_Controller/Altera_UP_SYNC_FIFO.v|Audio_Controller/Altera_UP_Clock_Edge.v|Audio_Controller/Altera_UP_Audio_Out_Serializer.v|Audio_Controller/Altera_UP_Audio_In_Deserializer.v|Audio_Controller/Altera_UP_Audio_Bit_Counter.v|tb_switch_piano.v|switch_piano.v|
 !s90 -reportprogress|300|switch_piano.v|tb_switch_piano.v|Audio_Controller/Altera_UP_Audio_Bit_Counter.v|Audio_Controller/Altera_UP_Audio_In_Deserializer.v|Audio_Controller/Altera_UP_Audio_Out_Serializer.v|Audio_Controller/Altera_UP_Clock_Edge.v|Audio_Controller/Altera_UP_SYNC_FIFO.v|Audio_Controller/Audio_Clock.v|Audio_Controller/Audio_Controller.v|avconf/I2C_Controller.v|avconf/avconf.v|
 !i113 1
-R9
+R10
 vtestbench
 R1
 !i10b 1
-!s100 =7Z<UMUdN9Bae5AGgQz5F1
-I9CSCMR@@D^ODd:IR_DQPC1
+!s100 0f^6akQK<ie]VJ@Fd5VI71
+ID=E>Qn8F`@j@L9<1ZbcK^3
 R2
 R0
-w1795203246
+w1795751094
 8testbench.v
 Ftestbench.v
 L0 3
-R5
+R6
 r1
 !s85 0
 31
-R6
 R7
 R8
-!i113 1
 R9
+!i113 1
+R10
+vvga_clock
+R1
+!i10b 1
+!s100 f=::gB>GI6OK5OCM;2;gT0
+I2oSII<<L8C?gO6FKCc[GD0
+R2
+R0
+R3
+R4
+R5
+L0 567
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R10
+vvga_counter
+R1
+!i10b 1
+!s100 `4FAUVHJUF1LCQ7V0mL:E0
+ITo=WUSU:Y;:O196zM1d<;0
+R2
+R0
+R3
+R4
+R5
+L0 581
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R10
+vvga_renderer
+R1
+!i10b 1
+!s100 _KZC8H]8RD7JQgm63Xz<C0
+IW5IVJD;f]lAUZbN8?lL=I2
+R2
+R0
+R3
+R4
+R5
+L0 836
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R10
+vvga_sync
+R1
+!i10b 1
+!s100 BglHdgzT;C^8NWfX`HmLc2
+IK[RW]IA0Q58[HVTRCnRVX0
+R2
+R0
+R3
+R4
+R5
+L0 612
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R10
+vwaveform_buffer
+R1
+!i10b 1
+!s100 59dnaSQNGPzeUFQO^UKB53
+IFfMa;KoddRjIL;D`z@a:G1
+R2
+R0
+R3
+R4
+R5
+L0 624
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R10
+vwaveform_renderer
+R1
+!i10b 1
+!s100 =MX6Z5<5TzeAZkKfaGUU41
+IPaRMcChI^cZ?@3Qd@VJYV2
+R2
+R0
+R3
+R4
+R5
+L0 675
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R10
