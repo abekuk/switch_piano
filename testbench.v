@@ -1,4 +1,3 @@
-
 `timescale 1ns/1ps
 
 module testbench;
@@ -49,6 +48,7 @@ module testbench;
 
     always #10 CLOCK_50 = ~CLOCK_50;
 
+    // Simulation only: each ADSR step takes (setting + 1) * 100 clocks
     wire [17:0] sim_limit;
 
     assign sim_limit = (dut.AF.setting + 18'd1) * 18'd100 - 18'd1;
@@ -67,6 +67,15 @@ module testbench;
         end
     endtask
 
+    task press_up_down;
+        begin
+            KEY[2:1] = 2'b00;
+            #200;
+            KEY[2:1] = 2'b11;
+            #200;
+        end
+    endtask
+
     initial begin
 
         CLOCK_50 = 0;
@@ -78,47 +87,84 @@ module testbench;
         #100;
         KEY = 4'b1111;
 
-        // IDLE: no sound, HEX displays blank
+        // IDLE: no sound, HEX blank
         #50000;
 
-        // C4: attack, decay and sustain
+        // C4 held: attack to 255, decay to 170, sustain
         SW = 8'b00000001;
-        #6000000;
-
-        // C5: restart waveform and ADSR envelope
-        SW = 8'b10000000;
         #4000000;
 
-        // Multiple switches: C5 retains priority
-        SW = 8'b10010001;
-        #2000000;
-
-        // Release: amplitude decreases to zero
-        SW = 8'b00000000;
+        // C5: waveform and envelope restart
+        SW = 8'b10000000;
         #3000000;
 
-        // Select decay
-        press_key(0);
+        // C5 + G4 + C4: C5 keeps priority, no restart
+        SW = 8'b10010001;
+        #1000000;
 
-        // Increase decay from 3 to 4
+        // All off: release to 0, then IDLE
+        SW = 8'b00000000;
+        #2500000;
+
+        // D4 tapped: attack cut short, goes straight to release
+        SW = 8'b00000010;
+        #500000;
+        SW = 8'b00000000;
+        #400000;
+
+        // D4 pressed again during release: restarts attack
+        SW = 8'b00000010;
+        #2500000;
+        SW = 8'b00000000;
+        #2000000;
+
+        // Attack 2 -> 3
         press_key(1);
 
-        // Decrease decay from 4 to 2
+        // Select decay, 3 -> 0 (stops at 0)
+        press_key(0);
+        press_key(2);
+        press_key(2);
         press_key(2);
         press_key(2);
 
-        // Select sustain
+        // Select sustain, KEY1 and KEY2 together: no change
+        press_key(0);
+        press_up_down;
+
+        // Sustain 10 -> 5
+        press_key(2);
+        press_key(2);
+        press_key(2);
+        press_key(2);
+        press_key(2);
+
+        // Select release, 4 -> 2
+        press_key(0);
+        press_key(2);
+        press_key(2);
+
+        // Selection wraps back to attack
         press_key(0);
 
-        // E4 with updated decay setting
+        // E4 with new settings: slower attack, fast decay to 85
         SW = 8'b00000100;
         #3000000;
 
-        // Release E4
+        // Shorter release
         SW = 8'b00000000;
+        #1000000;
+
+        // A4 held, then reset (KEY3) mid-note: settings back to default
+        SW = 8'b00100000;
+        #1000000;
+        KEY[3] = 0;
+        #100;
+        KEY[3] = 1;
         #2000000;
 
-        release dut.AF.limit;
+        SW = 8'b00000000;
+        #2500000;
 
         $stop;
 
