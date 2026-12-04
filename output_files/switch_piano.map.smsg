@@ -1,0 +1,3 @@
+Info (10281): Verilog HDL Declaration information at switch_piano.v(327): object "attack" differs only in case from object "ATTACK" in the same scope File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 327
+Info (10281): Verilog HDL Declaration information at switch_piano.v(328): object "decay" differs only in case from object "DECAY" in the same scope File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 328
+Info (10281): Verilog HDL Declaration information at switch_piano.v(329): object "sustain" differs only in case from object "SUSTAIN" in the same scope File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 329

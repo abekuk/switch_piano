@@ -3,107 +3,107 @@ Timing Analyzer Summary
 ------------------------------------------------------------
 
 Type  : Slow 1100mV 85C Model Setup 'CLOCK_50'
-Slack : -4.309
-TNS   : -4.309
+Slack : -4.085
+TNS   : -4.085
 
 Type  : Slow 1100mV 85C Model Setup 'avconf:audio_config|mI2C_CTRL_CLK'
-Slack : -2.059
-TNS   : -115.495
-
-Type  : Slow 1100mV 85C Model Hold 'avconf:audio_config|mI2C_CTRL_CLK'
-Slack : 0.209
-TNS   : 0.000
+Slack : -2.289
+TNS   : -118.960
 
 Type  : Slow 1100mV 85C Model Hold 'CLOCK_50'
 Slack : 0.232
 TNS   : 0.000
 
+Type  : Slow 1100mV 85C Model Hold 'avconf:audio_config|mI2C_CTRL_CLK'
+Slack : 0.432
+TNS   : 0.000
+
 Type  : Slow 1100mV 85C Model Minimum Pulse Width 'avconf:audio_config|mI2C_CTRL_CLK'
 Slack : -0.394
-TNS   : -36.038
+TNS   : -39.332
 
 Type  : Slow 1100mV 85C Model Minimum Pulse Width 'audio|Audio_Clock|altpll_component|auto_generated|generic_pll1~FRACTIONAL_PLL|vcoph[0]'
 Slack : 1.666
 TNS   : 0.000
 
 Type  : Slow 1100mV 85C Model Minimum Pulse Width 'CLOCK_50'
-Slack : 8.764
+Slack : 8.651
 TNS   : 0.000
 
 Type  : Slow 1100mV 0C Model Setup 'CLOCK_50'
-Slack : -4.185
-TNS   : -4.185
+Slack : -3.982
+TNS   : -3.982
 
 Type  : Slow 1100mV 0C Model Setup 'avconf:audio_config|mI2C_CTRL_CLK'
-Slack : -2.050
-TNS   : -111.435
+Slack : -2.217
+TNS   : -115.474
 
 Type  : Slow 1100mV 0C Model Hold 'CLOCK_50'
-Slack : 0.218
+Slack : 0.222
 TNS   : 0.000
 
 Type  : Slow 1100mV 0C Model Hold 'avconf:audio_config|mI2C_CTRL_CLK'
-Slack : 0.244
+Slack : 0.447
 TNS   : 0.000
 
 Type  : Slow 1100mV 0C Model Minimum Pulse Width 'avconf:audio_config|mI2C_CTRL_CLK'
 Slack : -0.394
-TNS   : -35.732
+TNS   : -38.449
 
 Type  : Slow 1100mV 0C Model Minimum Pulse Width 'audio|Audio_Clock|altpll_component|auto_generated|generic_pll1~FRACTIONAL_PLL|vcoph[0]'
 Slack : 1.666
 TNS   : 0.000
 
 Type  : Slow 1100mV 0C Model Minimum Pulse Width 'CLOCK_50'
-Slack : 8.729
+Slack : 8.627
 TNS   : 0.000
 
 Type  : Fast 1100mV 85C Model Setup 'CLOCK_50'
-Slack : -3.483
-TNS   : -3.483
+Slack : -3.298
+TNS   : -3.298
 
 Type  : Fast 1100mV 85C Model Setup 'avconf:audio_config|mI2C_CTRL_CLK'
-Slack : -0.858
-TNS   : -46.398
-
-Type  : Fast 1100mV 85C Model Hold 'avconf:audio_config|mI2C_CTRL_CLK'
-Slack : 0.055
-TNS   : 0.000
+Slack : -1.077
+TNS   : -52.173
 
 Type  : Fast 1100mV 85C Model Hold 'CLOCK_50'
-Slack : 0.134
+Slack : 0.133
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Hold 'avconf:audio_config|mI2C_CTRL_CLK'
+Slack : 0.159
 TNS   : 0.000
 
 Type  : Fast 1100mV 85C Model Minimum Pulse Width 'avconf:audio_config|mI2C_CTRL_CLK'
-Slack : 0.080
-TNS   : 0.000
+Slack : -0.002
+TNS   : -0.010
 
 Type  : Fast 1100mV 85C Model Minimum Pulse Width 'audio|Audio_Clock|altpll_component|auto_generated|generic_pll1~FRACTIONAL_PLL|vcoph[0]'
 Slack : 1.666
 TNS   : 0.000
 
 Type  : Fast 1100mV 85C Model Minimum Pulse Width 'CLOCK_50'
-Slack : 8.475
+Slack : 8.480
 TNS   : 0.000
 
 Type  : Fast 1100mV 0C Model Setup 'CLOCK_50'
-Slack : -2.985
-TNS   : -2.985
+Slack : -2.809
+TNS   : -2.809
 
 Type  : Fast 1100mV 0C Model Setup 'avconf:audio_config|mI2C_CTRL_CLK'
-Slack : -0.747
-TNS   : -39.244
-
-Type  : Fast 1100mV 0C Model Hold 'avconf:audio_config|mI2C_CTRL_CLK'
-Slack : 0.053
-TNS   : 0.000
+Slack : -0.928
+TNS   : -44.490
 
 Type  : Fast 1100mV 0C Model Hold 'CLOCK_50'
-Slack : 0.122
+Slack : 0.121
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Hold 'avconf:audio_config|mI2C_CTRL_CLK'
+Slack : 0.146
 TNS   : 0.000
 
 Type  : Fast 1100mV 0C Model Minimum Pulse Width 'avconf:audio_config|mI2C_CTRL_CLK'
-Slack : 0.096
+Slack : 0.030
 TNS   : 0.000
 
 Type  : Fast 1100mV 0C Model Minimum Pulse Width 'audio|Audio_Clock|altpll_component|auto_generated|generic_pll1~FRACTIONAL_PLL|vcoph[0]'
@@ -111,7 +111,7 @@ Slack : 1.666
 TNS   : 0.000
 
 Type  : Fast 1100mV 0C Model Minimum Pulse Width 'CLOCK_50'
-Slack : 8.431
+Slack : 8.434
 TNS   : 0.000
 
 ------------------------------------------------------------

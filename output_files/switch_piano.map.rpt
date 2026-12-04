@@ -1,5 +1,5 @@
 Analysis & Synthesis report for switch_piano
-Fri Nov 20 14:50:08 2026
+Fri Nov 27 13:48:21 2026
 Quartus Prime Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition
 
 
@@ -24,29 +24,33 @@ Quartus Prime Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition
  16. Source assignments for Audio_Controller:audio|Altera_UP_Audio_In_Deserializer:Audio_In_Deserializer|Altera_UP_SYNC_FIFO:Audio_In_Right_Channel_FIFO|scfifo:Sync_FIFO|scfifo_7ba1:auto_generated|a_dpfifo_q2a1:dpfifo|altsyncram_n3i1:FIFOram
  17. Source assignments for Audio_Controller:audio|Altera_UP_Audio_Out_Serializer:Audio_Out_Serializer|Altera_UP_SYNC_FIFO:Audio_Out_Left_Channel_FIFO|scfifo:Sync_FIFO|scfifo_7ba1:auto_generated|a_dpfifo_q2a1:dpfifo|altsyncram_n3i1:FIFOram
  18. Source assignments for Audio_Controller:audio|Altera_UP_Audio_Out_Serializer:Audio_Out_Serializer|Altera_UP_SYNC_FIFO:Audio_Out_Right_Channel_FIFO|scfifo:Sync_FIFO|scfifo_7ba1:auto_generated|a_dpfifo_q2a1:dpfifo|altsyncram_n3i1:FIFOram
- 19. Parameter Settings for User Entity Instance: Audio_Controller:audio|Altera_UP_Audio_In_Deserializer:Audio_In_Deserializer
- 20. Parameter Settings for User Entity Instance: Audio_Controller:audio|Altera_UP_Audio_In_Deserializer:Audio_In_Deserializer|Altera_UP_Audio_Bit_Counter:Audio_Out_Bit_Counter
- 21. Parameter Settings for User Entity Instance: Audio_Controller:audio|Altera_UP_Audio_In_Deserializer:Audio_In_Deserializer|Altera_UP_SYNC_FIFO:Audio_In_Left_Channel_FIFO
- 22. Parameter Settings for User Entity Instance: Audio_Controller:audio|Altera_UP_Audio_In_Deserializer:Audio_In_Deserializer|Altera_UP_SYNC_FIFO:Audio_In_Left_Channel_FIFO|scfifo:Sync_FIFO
- 23. Parameter Settings for User Entity Instance: Audio_Controller:audio|Altera_UP_Audio_In_Deserializer:Audio_In_Deserializer|Altera_UP_SYNC_FIFO:Audio_In_Right_Channel_FIFO
- 24. Parameter Settings for User Entity Instance: Audio_Controller:audio|Altera_UP_Audio_In_Deserializer:Audio_In_Deserializer|Altera_UP_SYNC_FIFO:Audio_In_Right_Channel_FIFO|scfifo:Sync_FIFO
- 25. Parameter Settings for User Entity Instance: Audio_Controller:audio|Altera_UP_Audio_Out_Serializer:Audio_Out_Serializer
- 26. Parameter Settings for User Entity Instance: Audio_Controller:audio|Altera_UP_Audio_Out_Serializer:Audio_Out_Serializer|Altera_UP_SYNC_FIFO:Audio_Out_Left_Channel_FIFO
- 27. Parameter Settings for User Entity Instance: Audio_Controller:audio|Altera_UP_Audio_Out_Serializer:Audio_Out_Serializer|Altera_UP_SYNC_FIFO:Audio_Out_Left_Channel_FIFO|scfifo:Sync_FIFO
- 28. Parameter Settings for User Entity Instance: Audio_Controller:audio|Altera_UP_Audio_Out_Serializer:Audio_Out_Serializer|Altera_UP_SYNC_FIFO:Audio_Out_Right_Channel_FIFO
- 29. Parameter Settings for User Entity Instance: Audio_Controller:audio|Altera_UP_Audio_Out_Serializer:Audio_Out_Serializer|Altera_UP_SYNC_FIFO:Audio_Out_Right_Channel_FIFO|scfifo:Sync_FIFO
- 30. Parameter Settings for User Entity Instance: Audio_Controller:audio|Audio_Clock:Audio_Clock|altpll:altpll_component
- 31. Parameter Settings for User Entity Instance: avconf:audio_config
- 32. scfifo Parameter Settings by Entity Instance
- 33. altpll Parameter Settings by Entity Instance
- 34. Port Connectivity Checks: "avconf:audio_config|I2C_Controller:u0"
- 35. Port Connectivity Checks: "Audio_Controller:audio|Audio_Clock:Audio_Clock"
- 36. Port Connectivity Checks: "Audio_Controller:audio|Altera_UP_Audio_Out_Serializer:Audio_Out_Serializer"
- 37. Port Connectivity Checks: "Audio_Controller:audio|Altera_UP_Audio_In_Deserializer:Audio_In_Deserializer"
- 38. Port Connectivity Checks: "Audio_Controller:audio"
- 39. Post-Synthesis Netlist Statistics for Top Partition
- 40. Elapsed Time Per Partition
- 41. Analysis & Synthesis Messages
+ 19. Parameter Settings for User Entity Instance: adsr_fsm:AF
+ 20. Parameter Settings for User Entity Instance: Audio_Controller:audio|Altera_UP_Audio_In_Deserializer:Audio_In_Deserializer
+ 21. Parameter Settings for User Entity Instance: Audio_Controller:audio|Altera_UP_Audio_In_Deserializer:Audio_In_Deserializer|Altera_UP_Audio_Bit_Counter:Audio_Out_Bit_Counter
+ 22. Parameter Settings for User Entity Instance: Audio_Controller:audio|Altera_UP_Audio_In_Deserializer:Audio_In_Deserializer|Altera_UP_SYNC_FIFO:Audio_In_Left_Channel_FIFO
+ 23. Parameter Settings for User Entity Instance: Audio_Controller:audio|Altera_UP_Audio_In_Deserializer:Audio_In_Deserializer|Altera_UP_SYNC_FIFO:Audio_In_Left_Channel_FIFO|scfifo:Sync_FIFO
+ 24. Parameter Settings for User Entity Instance: Audio_Controller:audio|Altera_UP_Audio_In_Deserializer:Audio_In_Deserializer|Altera_UP_SYNC_FIFO:Audio_In_Right_Channel_FIFO
+ 25. Parameter Settings for User Entity Instance: Audio_Controller:audio|Altera_UP_Audio_In_Deserializer:Audio_In_Deserializer|Altera_UP_SYNC_FIFO:Audio_In_Right_Channel_FIFO|scfifo:Sync_FIFO
+ 26. Parameter Settings for User Entity Instance: Audio_Controller:audio|Altera_UP_Audio_Out_Serializer:Audio_Out_Serializer
+ 27. Parameter Settings for User Entity Instance: Audio_Controller:audio|Altera_UP_Audio_Out_Serializer:Audio_Out_Serializer|Altera_UP_SYNC_FIFO:Audio_Out_Left_Channel_FIFO
+ 28. Parameter Settings for User Entity Instance: Audio_Controller:audio|Altera_UP_Audio_Out_Serializer:Audio_Out_Serializer|Altera_UP_SYNC_FIFO:Audio_Out_Left_Channel_FIFO|scfifo:Sync_FIFO
+ 29. Parameter Settings for User Entity Instance: Audio_Controller:audio|Altera_UP_Audio_Out_Serializer:Audio_Out_Serializer|Altera_UP_SYNC_FIFO:Audio_Out_Right_Channel_FIFO
+ 30. Parameter Settings for User Entity Instance: Audio_Controller:audio|Altera_UP_Audio_Out_Serializer:Audio_Out_Serializer|Altera_UP_SYNC_FIFO:Audio_Out_Right_Channel_FIFO|scfifo:Sync_FIFO
+ 31. Parameter Settings for User Entity Instance: Audio_Controller:audio|Audio_Clock:Audio_Clock|altpll:altpll_component
+ 32. Parameter Settings for User Entity Instance: avconf:audio_config
+ 33. scfifo Parameter Settings by Entity Instance
+ 34. altpll Parameter Settings by Entity Instance
+ 35. Port Connectivity Checks: "avconf:audio_config|I2C_Controller:u0"
+ 36. Port Connectivity Checks: "Audio_Controller:audio|Audio_Clock:Audio_Clock"
+ 37. Port Connectivity Checks: "Audio_Controller:audio|Altera_UP_Audio_Out_Serializer:Audio_Out_Serializer"
+ 38. Port Connectivity Checks: "Audio_Controller:audio|Altera_UP_Audio_In_Deserializer:Audio_In_Deserializer"
+ 39. Port Connectivity Checks: "Audio_Controller:audio"
+ 40. Port Connectivity Checks: "adsr_fsm:AF"
+ 41. Port Connectivity Checks: "adsr_control:AC"
+ 42. Post-Synthesis Netlist Statistics for Top Partition
+ 43. Elapsed Time Per Partition
+ 44. Analysis & Synthesis Messages
+ 45. Analysis & Synthesis Suppressed Messages
 
 
 
@@ -72,14 +76,14 @@ refer to the applicable agreement for further details.
 +-------------------------------------------------------------------------------+
 ; Analysis & Synthesis Summary                                                  ;
 +---------------------------------+---------------------------------------------+
-; Analysis & Synthesis Status     ; Successful - Fri Nov 20 14:50:08 2026       ;
+; Analysis & Synthesis Status     ; Successful - Fri Nov 27 13:48:21 2026       ;
 ; Quartus Prime Version           ; 18.1.0 Build 625 09/12/2018 SJ Lite Edition ;
 ; Revision Name                   ; switch_piano                                ;
 ; Top-level Entity Name           ; switch_piano                                ;
 ; Family                          ; Cyclone V                                   ;
 ; Logic utilization (in ALMs)     ; N/A                                         ;
-; Total registers                 ; 210                                         ;
-; Total pins                      ; 21                                          ;
+; Total registers                 ; 3182                                        ;
+; Total pins                      ; 64                                          ;
 ; Total virtual pins              ; 0                                           ;
 ; Total block memory bits         ; 8,192                                       ;
 ; Total DSP Blocks                ; 0                                           ;
@@ -193,7 +197,13 @@ refer to the applicable agreement for further details.
 ; Usage by Processor         ; % Time Used ;
 ;     Processor 1            ; 100.0%      ;
 ;     Processor 2            ;   0.0%      ;
-;     Processors 3-16        ;   0.0%      ;
+;     Processor 3            ;   0.0%      ;
+;     Processor 4            ;   0.0%      ;
+;     Processor 5            ;   0.0%      ;
+;     Processor 6            ;   0.0%      ;
+;     Processor 7            ;   0.0%      ;
+;     Processor 8            ;   0.0%      ;
+;     Processors 9-16        ;   0.0%      ;
 +----------------------------+-------------+
 
 
@@ -239,18 +249,18 @@ refer to the applicable agreement for further details.
 +---------------------------------------------+----------------+
 ; Resource                                    ; Usage          ;
 +---------------------------------------------+----------------+
-; Estimate of Logic utilization (ALMs needed) ; 187            ;
+; Estimate of Logic utilization (ALMs needed) ; 1966           ;
 ;                                             ;                ;
-; Combinational ALUT usage for logic          ; 297            ;
-;     -- 7 input functions                    ; 2              ;
-;     -- 6 input functions                    ; 72             ;
-;     -- 5 input functions                    ; 79             ;
-;     -- 4 input functions                    ; 21             ;
-;     -- <=3 input functions                  ; 123            ;
+; Combinational ALUT usage for logic          ; 1774           ;
+;     -- 7 input functions                    ; 10             ;
+;     -- 6 input functions                    ; 679            ;
+;     -- 5 input functions                    ; 93             ;
+;     -- 4 input functions                    ; 71             ;
+;     -- <=3 input functions                  ; 921            ;
 ;                                             ;                ;
-; Dedicated logic registers                   ; 210            ;
+; Dedicated logic registers                   ; 3182           ;
 ;                                             ;                ;
-; I/O pins                                    ; 21             ;
+; I/O pins                                    ; 64             ;
 ; Total MLAB memory bits                      ; 0              ;
 ; Total block memory bits                     ; 8192           ;
 ;                                             ;                ;
@@ -260,9 +270,9 @@ refer to the applicable agreement for further details.
 ;     -- PLLs                                 ; 1              ;
 ;                                             ;                ;
 ; Maximum fan-out node                        ; CLOCK_50~input ;
-; Maximum fan-out                             ; 217            ;
-; Total fan-out                               ; 3003           ;
-; Average fan-out                             ; 4.86           ;
+; Maximum fan-out                             ; 3189           ;
+; Total fan-out                               ; 19208          ;
+; Average fan-out                             ; 3.73           ;
 +---------------------------------------------+----------------+
 
 
@@ -271,33 +281,43 @@ refer to the applicable agreement for further details.
 +-------------------------------------------------------------+---------------------+---------------------------+-------------------+------------+------+--------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------------+--------------+
 ; Compilation Hierarchy Node                                  ; Combinational ALUTs ; Dedicated Logic Registers ; Block Memory Bits ; DSP Blocks ; Pins ; Virtual Pins ; Full Hierarchy Name                                                                                                                                                                                                                ; Entity Name                    ; Library Name ;
 +-------------------------------------------------------------+---------------------+---------------------------+-------------------+------------+------+--------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------------+--------------+
-; |switch_piano                                               ; 297 (38)            ; 210 (25)                  ; 8192              ; 0          ; 21   ; 0            ; |switch_piano                                                                                                                                                                                                                      ; switch_piano                   ; work         ;
-;    |Audio_Controller:audio|                                 ; 155 (2)             ; 110 (2)                   ; 8192              ; 0          ; 0    ; 0            ; |switch_piano|Audio_Controller:audio                                                                                                                                                                                               ; Audio_Controller               ; work         ;
-;       |Altera_UP_Audio_Out_Serializer:Audio_Out_Serializer| ; 152 (57)            ; 104 (38)                  ; 8192              ; 0          ; 0    ; 0            ; |switch_piano|Audio_Controller:audio|Altera_UP_Audio_Out_Serializer:Audio_Out_Serializer                                                                                                                                           ; Altera_UP_Audio_Out_Serializer ; work         ;
-;          |Altera_UP_SYNC_FIFO:Audio_Out_Left_Channel_FIFO|  ; 48 (0)              ; 33 (0)                    ; 4096              ; 0          ; 0    ; 0            ; |switch_piano|Audio_Controller:audio|Altera_UP_Audio_Out_Serializer:Audio_Out_Serializer|Altera_UP_SYNC_FIFO:Audio_Out_Left_Channel_FIFO                                                                                           ; Altera_UP_SYNC_FIFO            ; work         ;
-;             |scfifo:Sync_FIFO|                              ; 48 (0)              ; 33 (0)                    ; 4096              ; 0          ; 0    ; 0            ; |switch_piano|Audio_Controller:audio|Altera_UP_Audio_Out_Serializer:Audio_Out_Serializer|Altera_UP_SYNC_FIFO:Audio_Out_Left_Channel_FIFO|scfifo:Sync_FIFO                                                                          ; scfifo                         ; work         ;
-;                |scfifo_7ba1:auto_generated|                 ; 48 (0)              ; 33 (0)                    ; 4096              ; 0          ; 0    ; 0            ; |switch_piano|Audio_Controller:audio|Altera_UP_Audio_Out_Serializer:Audio_Out_Serializer|Altera_UP_SYNC_FIFO:Audio_Out_Left_Channel_FIFO|scfifo:Sync_FIFO|scfifo_7ba1:auto_generated                                               ; scfifo_7ba1                    ; work         ;
-;                   |a_dpfifo_q2a1:dpfifo|                    ; 48 (25)             ; 33 (13)                   ; 4096              ; 0          ; 0    ; 0            ; |switch_piano|Audio_Controller:audio|Altera_UP_Audio_Out_Serializer:Audio_Out_Serializer|Altera_UP_SYNC_FIFO:Audio_Out_Left_Channel_FIFO|scfifo:Sync_FIFO|scfifo_7ba1:auto_generated|a_dpfifo_q2a1:dpfifo                          ; a_dpfifo_q2a1                  ; work         ;
+; |switch_piano                                               ; 1774 (11)           ; 3182 (0)                  ; 8192              ; 0          ; 64   ; 0            ; |switch_piano                                                                                                                                                                                                                      ; switch_piano                   ; work         ;
+;    |Audio_Controller:audio|                                 ; 152 (2)             ; 110 (2)                   ; 8192              ; 0          ; 0    ; 0            ; |switch_piano|Audio_Controller:audio                                                                                                                                                                                               ; Audio_Controller               ; work         ;
+;       |Altera_UP_Audio_Out_Serializer:Audio_Out_Serializer| ; 150 (55)            ; 104 (38)                  ; 8192              ; 0          ; 0    ; 0            ; |switch_piano|Audio_Controller:audio|Altera_UP_Audio_Out_Serializer:Audio_Out_Serializer                                                                                                                                           ; Altera_UP_Audio_Out_Serializer ; work         ;
+;          |Altera_UP_SYNC_FIFO:Audio_Out_Left_Channel_FIFO|  ; 47 (0)              ; 33 (0)                    ; 4096              ; 0          ; 0    ; 0            ; |switch_piano|Audio_Controller:audio|Altera_UP_Audio_Out_Serializer:Audio_Out_Serializer|Altera_UP_SYNC_FIFO:Audio_Out_Left_Channel_FIFO                                                                                           ; Altera_UP_SYNC_FIFO            ; work         ;
+;             |scfifo:Sync_FIFO|                              ; 47 (0)              ; 33 (0)                    ; 4096              ; 0          ; 0    ; 0            ; |switch_piano|Audio_Controller:audio|Altera_UP_Audio_Out_Serializer:Audio_Out_Serializer|Altera_UP_SYNC_FIFO:Audio_Out_Left_Channel_FIFO|scfifo:Sync_FIFO                                                                          ; scfifo                         ; work         ;
+;                |scfifo_7ba1:auto_generated|                 ; 47 (0)              ; 33 (0)                    ; 4096              ; 0          ; 0    ; 0            ; |switch_piano|Audio_Controller:audio|Altera_UP_Audio_Out_Serializer:Audio_Out_Serializer|Altera_UP_SYNC_FIFO:Audio_Out_Left_Channel_FIFO|scfifo:Sync_FIFO|scfifo_7ba1:auto_generated                                               ; scfifo_7ba1                    ; work         ;
+;                   |a_dpfifo_q2a1:dpfifo|                    ; 47 (24)             ; 33 (13)                   ; 4096              ; 0          ; 0    ; 0            ; |switch_piano|Audio_Controller:audio|Altera_UP_Audio_Out_Serializer:Audio_Out_Serializer|Altera_UP_SYNC_FIFO:Audio_Out_Left_Channel_FIFO|scfifo:Sync_FIFO|scfifo_7ba1:auto_generated|a_dpfifo_q2a1:dpfifo                          ; a_dpfifo_q2a1                  ; work         ;
 ;                      |altsyncram_n3i1:FIFOram|              ; 0 (0)               ; 0 (0)                     ; 4096              ; 0          ; 0    ; 0            ; |switch_piano|Audio_Controller:audio|Altera_UP_Audio_Out_Serializer:Audio_Out_Serializer|Altera_UP_SYNC_FIFO:Audio_Out_Left_Channel_FIFO|scfifo:Sync_FIFO|scfifo_7ba1:auto_generated|a_dpfifo_q2a1:dpfifo|altsyncram_n3i1:FIFOram  ; altsyncram_n3i1                ; work         ;
 ;                      |cntr_h2b:rd_ptr_msb|                  ; 7 (7)               ; 6 (6)                     ; 0                 ; 0          ; 0    ; 0            ; |switch_piano|Audio_Controller:audio|Altera_UP_Audio_Out_Serializer:Audio_Out_Serializer|Altera_UP_SYNC_FIFO:Audio_Out_Left_Channel_FIFO|scfifo:Sync_FIFO|scfifo_7ba1:auto_generated|a_dpfifo_q2a1:dpfifo|cntr_h2b:rd_ptr_msb      ; cntr_h2b                       ; work         ;
 ;                      |cntr_i2b:wr_ptr|                      ; 8 (8)               ; 7 (7)                     ; 0                 ; 0          ; 0    ; 0            ; |switch_piano|Audio_Controller:audio|Altera_UP_Audio_Out_Serializer:Audio_Out_Serializer|Altera_UP_SYNC_FIFO:Audio_Out_Left_Channel_FIFO|scfifo:Sync_FIFO|scfifo_7ba1:auto_generated|a_dpfifo_q2a1:dpfifo|cntr_i2b:wr_ptr          ; cntr_i2b                       ; work         ;
 ;                      |cntr_u27:usedw_counter|               ; 8 (8)               ; 7 (7)                     ; 0                 ; 0          ; 0    ; 0            ; |switch_piano|Audio_Controller:audio|Altera_UP_Audio_Out_Serializer:Audio_Out_Serializer|Altera_UP_SYNC_FIFO:Audio_Out_Left_Channel_FIFO|scfifo:Sync_FIFO|scfifo_7ba1:auto_generated|a_dpfifo_q2a1:dpfifo|cntr_u27:usedw_counter   ; cntr_u27                       ; work         ;
-;          |Altera_UP_SYNC_FIFO:Audio_Out_Right_Channel_FIFO| ; 47 (0)              ; 33 (0)                    ; 4096              ; 0          ; 0    ; 0            ; |switch_piano|Audio_Controller:audio|Altera_UP_Audio_Out_Serializer:Audio_Out_Serializer|Altera_UP_SYNC_FIFO:Audio_Out_Right_Channel_FIFO                                                                                          ; Altera_UP_SYNC_FIFO            ; work         ;
-;             |scfifo:Sync_FIFO|                              ; 47 (0)              ; 33 (0)                    ; 4096              ; 0          ; 0    ; 0            ; |switch_piano|Audio_Controller:audio|Altera_UP_Audio_Out_Serializer:Audio_Out_Serializer|Altera_UP_SYNC_FIFO:Audio_Out_Right_Channel_FIFO|scfifo:Sync_FIFO                                                                         ; scfifo                         ; work         ;
-;                |scfifo_7ba1:auto_generated|                 ; 47 (0)              ; 33 (0)                    ; 4096              ; 0          ; 0    ; 0            ; |switch_piano|Audio_Controller:audio|Altera_UP_Audio_Out_Serializer:Audio_Out_Serializer|Altera_UP_SYNC_FIFO:Audio_Out_Right_Channel_FIFO|scfifo:Sync_FIFO|scfifo_7ba1:auto_generated                                              ; scfifo_7ba1                    ; work         ;
-;                   |a_dpfifo_q2a1:dpfifo|                    ; 47 (24)             ; 33 (13)                   ; 4096              ; 0          ; 0    ; 0            ; |switch_piano|Audio_Controller:audio|Altera_UP_Audio_Out_Serializer:Audio_Out_Serializer|Altera_UP_SYNC_FIFO:Audio_Out_Right_Channel_FIFO|scfifo:Sync_FIFO|scfifo_7ba1:auto_generated|a_dpfifo_q2a1:dpfifo                         ; a_dpfifo_q2a1                  ; work         ;
+;          |Altera_UP_SYNC_FIFO:Audio_Out_Right_Channel_FIFO| ; 48 (0)              ; 33 (0)                    ; 4096              ; 0          ; 0    ; 0            ; |switch_piano|Audio_Controller:audio|Altera_UP_Audio_Out_Serializer:Audio_Out_Serializer|Altera_UP_SYNC_FIFO:Audio_Out_Right_Channel_FIFO                                                                                          ; Altera_UP_SYNC_FIFO            ; work         ;
+;             |scfifo:Sync_FIFO|                              ; 48 (0)              ; 33 (0)                    ; 4096              ; 0          ; 0    ; 0            ; |switch_piano|Audio_Controller:audio|Altera_UP_Audio_Out_Serializer:Audio_Out_Serializer|Altera_UP_SYNC_FIFO:Audio_Out_Right_Channel_FIFO|scfifo:Sync_FIFO                                                                         ; scfifo                         ; work         ;
+;                |scfifo_7ba1:auto_generated|                 ; 48 (0)              ; 33 (0)                    ; 4096              ; 0          ; 0    ; 0            ; |switch_piano|Audio_Controller:audio|Altera_UP_Audio_Out_Serializer:Audio_Out_Serializer|Altera_UP_SYNC_FIFO:Audio_Out_Right_Channel_FIFO|scfifo:Sync_FIFO|scfifo_7ba1:auto_generated                                              ; scfifo_7ba1                    ; work         ;
+;                   |a_dpfifo_q2a1:dpfifo|                    ; 48 (25)             ; 33 (13)                   ; 4096              ; 0          ; 0    ; 0            ; |switch_piano|Audio_Controller:audio|Altera_UP_Audio_Out_Serializer:Audio_Out_Serializer|Altera_UP_SYNC_FIFO:Audio_Out_Right_Channel_FIFO|scfifo:Sync_FIFO|scfifo_7ba1:auto_generated|a_dpfifo_q2a1:dpfifo                         ; a_dpfifo_q2a1                  ; work         ;
 ;                      |altsyncram_n3i1:FIFOram|              ; 0 (0)               ; 0 (0)                     ; 4096              ; 0          ; 0    ; 0            ; |switch_piano|Audio_Controller:audio|Altera_UP_Audio_Out_Serializer:Audio_Out_Serializer|Altera_UP_SYNC_FIFO:Audio_Out_Right_Channel_FIFO|scfifo:Sync_FIFO|scfifo_7ba1:auto_generated|a_dpfifo_q2a1:dpfifo|altsyncram_n3i1:FIFOram ; altsyncram_n3i1                ; work         ;
 ;                      |cntr_h2b:rd_ptr_msb|                  ; 7 (7)               ; 6 (6)                     ; 0                 ; 0          ; 0    ; 0            ; |switch_piano|Audio_Controller:audio|Altera_UP_Audio_Out_Serializer:Audio_Out_Serializer|Altera_UP_SYNC_FIFO:Audio_Out_Right_Channel_FIFO|scfifo:Sync_FIFO|scfifo_7ba1:auto_generated|a_dpfifo_q2a1:dpfifo|cntr_h2b:rd_ptr_msb     ; cntr_h2b                       ; work         ;
 ;                      |cntr_i2b:wr_ptr|                      ; 8 (8)               ; 7 (7)                     ; 0                 ; 0          ; 0    ; 0            ; |switch_piano|Audio_Controller:audio|Altera_UP_Audio_Out_Serializer:Audio_Out_Serializer|Altera_UP_SYNC_FIFO:Audio_Out_Right_Channel_FIFO|scfifo:Sync_FIFO|scfifo_7ba1:auto_generated|a_dpfifo_q2a1:dpfifo|cntr_i2b:wr_ptr         ; cntr_i2b                       ; work         ;
 ;                      |cntr_u27:usedw_counter|               ; 8 (8)               ; 7 (7)                     ; 0                 ; 0          ; 0    ; 0            ; |switch_piano|Audio_Controller:audio|Altera_UP_Audio_Out_Serializer:Audio_Out_Serializer|Altera_UP_SYNC_FIFO:Audio_Out_Right_Channel_FIFO|scfifo:Sync_FIFO|scfifo_7ba1:auto_generated|a_dpfifo_q2a1:dpfifo|cntr_u27:usedw_counter  ; cntr_u27                       ; work         ;
 ;       |Altera_UP_Clock_Edge:Bit_Clock_Edges|                ; 0 (0)               ; 2 (2)                     ; 0                 ; 0          ; 0    ; 0            ; |switch_piano|Audio_Controller:audio|Altera_UP_Clock_Edge:Bit_Clock_Edges                                                                                                                                                          ; Altera_UP_Clock_Edge           ; work         ;
-;       |Altera_UP_Clock_Edge:DAC_Left_Right_Clock_Edges|     ; 1 (1)               ; 2 (2)                     ; 0                 ; 0          ; 0    ; 0            ; |switch_piano|Audio_Controller:audio|Altera_UP_Clock_Edge:DAC_Left_Right_Clock_Edges                                                                                                                                               ; Altera_UP_Clock_Edge           ; work         ;
+;       |Altera_UP_Clock_Edge:DAC_Left_Right_Clock_Edges|     ; 0 (0)               ; 2 (2)                     ; 0                 ; 0          ; 0    ; 0            ; |switch_piano|Audio_Controller:audio|Altera_UP_Clock_Edge:DAC_Left_Right_Clock_Edges                                                                                                                                               ; Altera_UP_Clock_Edge           ; work         ;
 ;       |Audio_Clock:Audio_Clock|                             ; 0 (0)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |switch_piano|Audio_Controller:audio|Audio_Clock:Audio_Clock                                                                                                                                                                       ; Audio_Clock                    ; work         ;
 ;          |altpll:altpll_component|                          ; 0 (0)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |switch_piano|Audio_Controller:audio|Audio_Clock:Audio_Clock|altpll:altpll_component                                                                                                                                               ; altpll                         ; work         ;
 ;             |Audio_Clock_altpll:auto_generated|             ; 0 (0)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |switch_piano|Audio_Controller:audio|Audio_Clock:Audio_Clock|altpll:altpll_component|Audio_Clock_altpll:auto_generated                                                                                                             ; Audio_Clock_altpll             ; work         ;
-;    |avconf:audio_config|                                    ; 97 (54)             ; 75 (45)                   ; 0                 ; 0          ; 0    ; 0            ; |switch_piano|avconf:audio_config                                                                                                                                                                                                  ; avconf                         ; work         ;
-;       |I2C_Controller:u0|                                   ; 43 (43)             ; 30 (30)                   ; 0                 ; 0          ; 0    ; 0            ; |switch_piano|avconf:audio_config|I2C_Controller:u0                                                                                                                                                                                ; I2C_Controller                 ; work         ;
+;    |adsr_control:AC|                                        ; 51 (51)             ; 27 (27)                   ; 0                 ; 0          ; 0    ; 0            ; |switch_piano|adsr_control:AC                                                                                                                                                                                                      ; adsr_control                   ; work         ;
+;    |adsr_fsm:AF|                                            ; 87 (87)             ; 29 (29)                   ; 0                 ; 0          ; 0    ; 0            ; |switch_piano|adsr_fsm:AF                                                                                                                                                                                                          ; adsr_fsm                       ; work         ;
+;    |audio_sync:SYNC|                                        ; 0 (0)               ; 3 (3)                     ; 0                 ; 0          ; 0    ; 0            ; |switch_piano|audio_sync:SYNC                                                                                                                                                                                                      ; audio_sync                     ; work         ;
+;    |avconf:audio_config|                                    ; 92 (53)             ; 75 (45)                   ; 0                 ; 0          ; 0    ; 0            ; |switch_piano|avconf:audio_config                                                                                                                                                                                                  ; avconf                         ; work         ;
+;       |I2C_Controller:u0|                                   ; 39 (39)             ; 30 (30)                   ; 0                 ; 0          ; 0    ; 0            ; |switch_piano|avconf:audio_config|I2C_Controller:u0                                                                                                                                                                                ; I2C_Controller                 ; work         ;
+;    |frequency_comparator:COMP|                              ; 7 (7)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |switch_piano|frequency_comparator:COMP                                                                                                                                                                                            ; frequency_comparator           ; work         ;
+;    |frequency_counter:FC|                                   ; 18 (18)             ; 17 (17)                   ; 0                 ; 0          ; 0    ; 0            ; |switch_piano|frequency_counter:FC                                                                                                                                                                                                 ; frequency_counter              ; work         ;
+;    |hex_display:HD|                                         ; 7 (7)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |switch_piano|hex_display:HD                                                                                                                                                                                                       ; hex_display                    ; work         ;
+;    |note_detector:ND|                                       ; 4 (4)               ; 4 (4)                     ; 0                 ; 0          ; 0    ; 0            ; |switch_piano|note_detector:ND                                                                                                                                                                                                     ; note_detector                  ; work         ;
+;    |note_register:NR|                                       ; 4 (4)               ; 3 (3)                     ; 0                 ; 0          ; 0    ; 0            ; |switch_piano|note_register:NR                                                                                                                                                                                                     ; note_register                  ; work         ;
 ;    |note_selector:NS|                                       ; 7 (7)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |switch_piano|note_selector:NS                                                                                                                                                                                                     ; note_selector                  ; work         ;
+;    |t_flip_flop:TFF|                                        ; 1 (1)               ; 1 (1)                     ; 0                 ; 0          ; 0    ; 0            ; |switch_piano|t_flip_flop:TFF                                                                                                                                                                                                      ; t_flip_flop                    ; work         ;
+;    |vga_display:VGA|                                        ; 1333 (1333)         ; 2913 (2913)               ; 0                 ; 0          ; 0    ; 0            ; |switch_piano|vga_display:VGA                                                                                                                                                                                                      ; vga_display                    ; work         ;
 +-------------------------------------------------------------+---------------------+---------------------------+-------------------+------------+------+--------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------------+--------------+
 Note: For table entries with two numbers listed, the numbers in parentheses indicate the number of resources of the given type used by the specific entity alone. The numbers listed outside of parentheses indicate the total resources of the given type used by the specific entity and all of its sub-entities in the hierarchy.
 
@@ -403,12 +423,12 @@ Encoding Type:  One-Hot
 +----------------------------------------------+-------+
 ; Statistic                                    ; Value ;
 +----------------------------------------------+-------+
-; Total registers                              ; 210   ;
-; Number of registers using Synchronous Clear  ; 124   ;
-; Number of registers using Synchronous Load   ; 0     ;
+; Total registers                              ; 3182  ;
+; Number of registers using Synchronous Clear  ; 1794  ;
+; Number of registers using Synchronous Load   ; 8     ;
 ; Number of registers using Asynchronous Clear ; 39    ;
 ; Number of registers using Asynchronous Load  ; 0     ;
-; Number of registers using Clock Enable       ; 113   ;
+; Number of registers using Clock Enable       ; 3034  ;
 ; Number of registers using Preset             ; 0     ;
 +----------------------------------------------+-------+
 
@@ -418,14 +438,14 @@ Encoding Type:  One-Hot
 +-----------------------------------------------------+---------+
 ; Inverted Register                                   ; Fan out ;
 +-----------------------------------------------------+---------+
-; avconf:audio_config|I2C_Controller:u0|SCLK          ; 2       ;
+; avconf:audio_config|I2C_Controller:u0|SCLK          ; 3       ;
 ; avconf:audio_config|I2C_Controller:u0|SD_COUNTER[5] ; 17      ;
-; avconf:audio_config|I2C_Controller:u0|SD_COUNTER[4] ; 19      ;
-; avconf:audio_config|I2C_Controller:u0|SD_COUNTER[3] ; 24      ;
-; avconf:audio_config|I2C_Controller:u0|SD_COUNTER[2] ; 20      ;
-; avconf:audio_config|I2C_Controller:u0|SD_COUNTER[1] ; 18      ;
-; avconf:audio_config|I2C_Controller:u0|SD_COUNTER[0] ; 26      ;
-; avconf:audio_config|I2C_Controller:u0|END           ; 5       ;
+; avconf:audio_config|I2C_Controller:u0|SD_COUNTER[4] ; 18      ;
+; avconf:audio_config|I2C_Controller:u0|SD_COUNTER[3] ; 20      ;
+; avconf:audio_config|I2C_Controller:u0|SD_COUNTER[2] ; 21      ;
+; avconf:audio_config|I2C_Controller:u0|SD_COUNTER[1] ; 17      ;
+; avconf:audio_config|I2C_Controller:u0|SD_COUNTER[0] ; 23      ;
+; avconf:audio_config|I2C_Controller:u0|END           ; 6       ;
 ; avconf:audio_config|I2C_Controller:u0|SDO           ; 2       ;
 ; Total number of inverted registers = 9              ;         ;
 +-----------------------------------------------------+---------+
@@ -436,9 +456,32 @@ Encoding Type:  One-Hot
 +--------------------+-----------+---------------+----------------------+------------------------+------------+-----------------------------------------------------------------------------------------------------------------+
 ; Multiplexer Inputs ; Bus Width ; Baseline Area ; Area if Restructured ; Saving if Restructured ; Registered ; Example Multiplexer Output                                                                                      ;
 +--------------------+-----------+---------------+----------------------+------------------------+------------+-----------------------------------------------------------------------------------------------------------------+
-; 4:1                ; 17 bits   ; 34 LEs        ; 0 LEs                ; 34 LEs                 ; Yes        ; |switch_piano|count[14]                                                                                         ;
-; 6:1                ; 31 bits   ; 124 LEs       ; 62 LEs               ; 62 LEs                 ; Yes        ; |switch_piano|Audio_Controller:audio|Altera_UP_Audio_Out_Serializer:Audio_Out_Serializer|data_out_shift_reg[20] ;
-; 3:1                ; 6 bits    ; 12 LEs        ; 6 LEs                ; 6 LEs                  ; Yes        ; |switch_piano|avconf:audio_config|I2C_Controller:u0|SD_COUNTER[0]                                               ;
+; 3:1                ; 3 bits    ; 6 LEs         ; 3 LEs                ; 3 LEs                  ; Yes        ; |switch_piano|note_register:NR|held_note[0]                                                                     ;
+; 3:1                ; 800 bits  ; 1600 LEs      ; 0 LEs                ; 1600 LEs               ; Yes        ; |switch_piano|vga_display:VGA|screen[48][8]                                                                     ;
+; 3:1                ; 640 bits  ; 1280 LEs      ; 640 LEs              ; 640 LEs                ; Yes        ; |switch_piano|vga_display:VGA|screen[40][7]                                                                     ;
+; 3:1                ; 795 bits  ; 1590 LEs      ; 0 LEs                ; 1590 LEs               ; Yes        ; |switch_piano|vga_display:VGA|history[153][0]                                                                   ;
+; 3:1                ; 12 bits   ; 24 LEs        ; 0 LEs                ; 24 LEs                 ; Yes        ; |switch_piano|vga_display:VGA|sample_count[0]                                                                   ;
+; 3:1                ; 636 bits  ; 1272 LEs      ; 636 LEs              ; 636 LEs                ; Yes        ; |switch_piano|vga_display:VGA|history[35][7]                                                                    ;
+; 3:1                ; 2 bits    ; 4 LEs         ; 2 LEs                ; 2 LEs                  ; Yes        ; |switch_piano|adsr_control:AC|selected[1]                                                                       ;
+; 4:1                ; 10 bits   ; 20 LEs        ; 0 LEs                ; 20 LEs                 ; Yes        ; |switch_piano|vga_display:VGA|x[5]                                                                              ;
+; 4:1                ; 10 bits   ; 20 LEs        ; 0 LEs                ; 20 LEs                 ; Yes        ; |switch_piano|vga_display:VGA|y[5]                                                                              ;
+; 4:1                ; 5 bits    ; 10 LEs        ; 10 LEs               ; 0 LEs                  ; Yes        ; |switch_piano|vga_display:VGA|history[159][1]                                                                   ;
+; 4:1                ; 4 bits    ; 8 LEs         ; 8 LEs                ; 0 LEs                  ; Yes        ; |switch_piano|vga_display:VGA|history[159][5]                                                                   ;
+; 4:1                ; 2 bits    ; 4 LEs         ; 2 LEs                ; 2 LEs                  ; Yes        ; |switch_piano|adsr_control:AC|attack[2]                                                                         ;
+; 4:1                ; 2 bits    ; 4 LEs         ; 2 LEs                ; 2 LEs                  ; Yes        ; |switch_piano|adsr_control:AC|decay[2]                                                                          ;
+; 4:1                ; 2 bits    ; 4 LEs         ; 2 LEs                ; 2 LEs                  ; Yes        ; |switch_piano|adsr_control:AC|release_time[1]                                                                   ;
+; 4:1                ; 2 bits    ; 4 LEs         ; 2 LEs                ; 2 LEs                  ; Yes        ; |switch_piano|adsr_control:AC|sustain[1]                                                                        ;
+; 6:1                ; 31 bits   ; 124 LEs       ; 62 LEs               ; 62 LEs                 ; Yes        ; |switch_piano|Audio_Controller:audio|Altera_UP_Audio_Out_Serializer:Audio_Out_Serializer|data_out_shift_reg[21] ;
+; 15:1               ; 8 bits    ; 80 LEs        ; 16 LEs               ; 64 LEs                 ; Yes        ; |switch_piano|adsr_fsm:AF|level[7]                                                                              ;
+; 14:1               ; 18 bits   ; 162 LEs       ; 0 LEs                ; 162 LEs                ; Yes        ; |switch_piano|adsr_fsm:AF|count[3]                                                                              ;
+; 17:1               ; 3 bits    ; 33 LEs        ; 21 LEs               ; 12 LEs                 ; Yes        ; |switch_piano|adsr_fsm:AF|state[1]                                                                              ;
+; 3:1                ; 6 bits    ; 12 LEs        ; 6 LEs                ; 6 LEs                  ; Yes        ; |switch_piano|avconf:audio_config|I2C_Controller:u0|SD_COUNTER[2]                                               ;
+; 4:1                ; 99 bits   ; 198 LEs       ; 198 LEs              ; 0 LEs                  ; No         ; |switch_piano|vga_display:VGA|Mux8                                                                              ;
+; 8:1                ; 4 bits    ; 20 LEs        ; 16 LEs               ; 4 LEs                  ; No         ; |switch_piano|adsr_fsm:AF|Mux0                                                                                  ;
+; 16:1               ; 18 bits   ; 180 LEs       ; 180 LEs              ; 0 LEs                  ; No         ; |switch_piano|vga_display:VGA|Mux8                                                                              ;
+; 64:1               ; 9 bits    ; 378 LEs       ; 378 LEs              ; 0 LEs                  ; No         ; |switch_piano|vga_display:VGA|Mux5                                                                              ;
+; 34:1               ; 9 bits    ; 198 LEs       ; 198 LEs              ; 0 LEs                  ; No         ; |switch_piano|vga_display:VGA|Mux8                                                                              ;
+; 35:1               ; 9 bits    ; 207 LEs       ; 207 LEs              ; 0 LEs                  ; No         ; |switch_piano|vga_display:VGA|previous_y[2]                                                                     ;
 +--------------------+-----------+---------------+----------------------+------------------------+------------+-----------------------------------------------------------------------------------------------------------------+
 
 
@@ -476,6 +519,20 @@ Encoding Type:  One-Hot
 +---------------------------------+--------------------+------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 ; OPTIMIZE_POWER_DURING_SYNTHESIS ; NORMAL_COMPILATION ; -    ; -                                                                                                                                                                             ;
 +---------------------------------+--------------------+------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+
++----------------------------------------------------------+
+; Parameter Settings for User Entity Instance: adsr_fsm:AF ;
++----------------+-------+---------------------------------+
+; Parameter Name ; Value ; Type                            ;
++----------------+-------+---------------------------------+
+; IDLE           ; 000   ; Unsigned Binary                 ;
+; ATTACK         ; 001   ; Unsigned Binary                 ;
+; DECAY          ; 010   ; Unsigned Binary                 ;
+; SUSTAIN        ; 011   ; Unsigned Binary                 ;
+; RELEASE        ; 100   ; Unsigned Binary                 ;
++----------------+-------+---------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
 
 
 +---------------------------------------------------------------------------------------------------------------------------+
@@ -1186,40 +1243,61 @@ Note: In order to hide this table in the UI and the text report file, please set
 +------------------------+--------+----------+----------------------------------------------------------------------------------------------------------+
 
 
++-----------------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "adsr_fsm:AF"                                                                         ;
++-------+--------+----------+-------------------------------------------------------------------------------------+
+; Port  ; Type   ; Severity ; Details                                                                             ;
++-------+--------+----------+-------------------------------------------------------------------------------------+
+; state ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed. ;
++-------+--------+----------+-------------------------------------------------------------------------------------+
+
+
++--------------------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "adsr_control:AC"                                                                        ;
++----------+--------+----------+-------------------------------------------------------------------------------------+
+; Port     ; Type   ; Severity ; Details                                                                             ;
++----------+--------+----------+-------------------------------------------------------------------------------------+
+; selected ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed. ;
++----------+--------+----------+-------------------------------------------------------------------------------------+
+
+
 +-----------------------------------------------------+
 ; Post-Synthesis Netlist Statistics for Top Partition ;
 +-----------------------+-----------------------------+
 ; Type                  ; Count                       ;
 +-----------------------+-----------------------------+
-; arriav_ff             ; 210                         ;
+; arriav_ff             ; 3182                        ;
 ;     CLR               ; 19                          ;
 ;     CLR SCLR          ; 16                          ;
-;     ENA               ; 38                          ;
+;     ENA               ; 1319                        ;
 ;     ENA CLR           ; 4                           ;
-;     ENA SCLR          ; 71                          ;
-;     SCLR              ; 37                          ;
-;     plain             ; 25                          ;
+;     ENA SCLR          ; 1707                        ;
+;     ENA SLD           ; 4                           ;
+;     SCLR              ; 71                          ;
+;     SLD               ; 4                           ;
+;     plain             ; 38                          ;
 ; arriav_io_obuf        ; 4                           ;
-; arriav_lcell_comb     ; 297                         ;
-;     arith             ; 87                          ;
-;         1 data inputs ; 73                          ;
-;         2 data inputs ; 14                          ;
-;     extend            ; 2                           ;
-;         7 data inputs ; 2                           ;
-;     normal            ; 208                         ;
-;         0 data inputs ; 1                           ;
-;         1 data inputs ; 1                           ;
-;         2 data inputs ; 18                          ;
-;         3 data inputs ; 16                          ;
-;         4 data inputs ; 21                          ;
-;         5 data inputs ; 79                          ;
-;         6 data inputs ; 72                          ;
-; boundary_port         ; 21                          ;
+; arriav_lcell_comb     ; 1779                        ;
+;     arith             ; 172                         ;
+;         0 data inputs ; 2                           ;
+;         1 data inputs ; 148                         ;
+;         2 data inputs ; 22                          ;
+;     extend            ; 10                          ;
+;         7 data inputs ; 10                          ;
+;     normal            ; 1597                        ;
+;         0 data inputs ; 2                           ;
+;         1 data inputs ; 7                           ;
+;         2 data inputs ; 695                         ;
+;         3 data inputs ; 50                          ;
+;         4 data inputs ; 71                          ;
+;         5 data inputs ; 93                          ;
+;         6 data inputs ; 679                         ;
+; boundary_port         ; 64                          ;
 ; generic_pll           ; 1                           ;
 ; stratixv_ram_block    ; 64                          ;
 ;                       ;                             ;
-; Max LUT depth         ; 4.00                        ;
-; Average LUT depth     ; 1.82                        ;
+; Max LUT depth         ; 9.00                        ;
+; Average LUT depth     ; 3.88                        ;
 +-----------------------+-----------------------------+
 
 
@@ -1228,7 +1306,7 @@ Note: In order to hide this table in the UI and the text report file, please set
 +----------------+--------------+
 ; Partition Name ; Elapsed Time ;
 +----------------+--------------+
-; Top            ; 00:00:01     ;
+; Top            ; 00:00:07     ;
 +----------------+--------------+
 
 
@@ -1238,13 +1316,24 @@ Note: In order to hide this table in the UI and the text report file, please set
 Info: *******************************************************************
 Info: Running Quartus Prime Analysis & Synthesis
     Info: Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition
-    Info: Processing started: Fri Nov 20 14:49:46 2026
+    Info: Processing started: Fri Nov 27 13:47:47 2026
 Info: Command: quartus_map --read_settings_files=on --write_settings_files=off switch_piano -c switch_piano
 Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
 Info (20030): Parallel compilation is enabled and will use 16 of the 16 processors detected
-Info (12021): Found 2 design units, including 2 entities, in source file switch_piano.v
-    Info (12023): Found entity 1: switch_piano File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 1
-    Info (12023): Found entity 2: note_selector File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 129
+Info (12021): Found 13 design units, including 13 entities, in source file switch_piano.v
+    Info (12023): Found entity 1: switch_piano File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 2
+    Info (12023): Found entity 2: note_selector File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 115
+    Info (12023): Found entity 3: note_register File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 144
+    Info (12023): Found entity 4: note_detector File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 161
+    Info (12023): Found entity 5: note_rom File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 186
+    Info (12023): Found entity 6: frequency_counter File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 207
+    Info (12023): Found entity 7: frequency_comparator File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 221
+    Info (12023): Found entity 8: t_flip_flop File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 232
+    Info (12023): Found entity 9: adsr_control File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 246
+    Info (12023): Found entity 10: adsr_fsm File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 321
+    Info (12023): Found entity 11: audio_sync File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 453
+    Info (12023): Found entity 12: vga_display File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 477
+    Info (12023): Found entity 13: hex_display File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 591
 Info (12021): Found 1 design units, including 1 entities, in source file audio_controller/altera_up_audio_bit_counter.v
     Info (12023): Found entity 1: Altera_UP_Audio_Bit_Counter File: C:/intelFPGA_lite/18.1/switch-piano/Audio_Controller/Altera_UP_Audio_Bit_Counter.v Line: 11
 Info (12021): Found 1 design units, including 1 entities, in source file audio_controller/altera_up_audio_in_deserializer.v
@@ -1264,8 +1353,21 @@ Info (12021): Found 1 design units, including 1 entities, in source file avconf/
 Info (12021): Found 1 design units, including 1 entities, in source file avconf/i2c_controller.v
     Info (12023): Found entity 1: I2C_Controller File: C:/intelFPGA_lite/18.1/switch-piano/avconf/I2C_Controller.v Line: 43
 Info (12127): Elaborating entity "switch_piano" for the top level hierarchy
-Info (12128): Elaborating entity "note_selector" for hierarchy "note_selector:NS" File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 31
-Info (12128): Elaborating entity "Audio_Controller" for hierarchy "Audio_Controller:audio" File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 118
+Info (12128): Elaborating entity "note_selector" for hierarchy "note_selector:NS" File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 51
+Info (12128): Elaborating entity "note_register" for hierarchy "note_register:NR" File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 53
+Info (12128): Elaborating entity "note_detector" for hierarchy "note_detector:ND" File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 55
+Info (12128): Elaborating entity "note_rom" for hierarchy "note_rom:ROM" File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 57
+Info (12128): Elaborating entity "frequency_counter" for hierarchy "frequency_counter:FC" File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 59
+Info (12128): Elaborating entity "frequency_comparator" for hierarchy "frequency_comparator:COMP" File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 61
+Info (12128): Elaborating entity "t_flip_flop" for hierarchy "t_flip_flop:TFF" File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 63
+Info (12128): Elaborating entity "adsr_control" for hierarchy "adsr_control:AC" File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 66
+Info (12128): Elaborating entity "adsr_fsm" for hierarchy "adsr_fsm:AF" File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 70
+Info (10264): Verilog HDL Case Statement information at switch_piano.v(351): all case item expressions in this case statement are onehot File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 351
+Info (12128): Elaborating entity "audio_sync" for hierarchy "audio_sync:SYNC" File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 76
+Info (12128): Elaborating entity "vga_display" for hierarchy "vga_display:VGA" File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 83
+Warning (10230): Verilog HDL assignment warning at switch_piano.v(570): truncated value with size 32 to match size of target (8) File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 570
+Info (12128): Elaborating entity "hex_display" for hierarchy "hex_display:HD" File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 85
+Info (12128): Elaborating entity "Audio_Controller" for hierarchy "Audio_Controller:audio" File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 103
 Info (12128): Elaborating entity "Altera_UP_Clock_Edge" for hierarchy "Audio_Controller:audio|Altera_UP_Clock_Edge:Bit_Clock_Edges" File: C:/intelFPGA_lite/18.1/switch-piano/Audio_Controller/Audio_Controller.v Line: 182
 Info (12128): Elaborating entity "Altera_UP_Audio_In_Deserializer" for hierarchy "Audio_Controller:audio|Altera_UP_Audio_In_Deserializer:Audio_In_Deserializer" File: C:/intelFPGA_lite/18.1/switch-piano/Audio_Controller/Audio_Controller.v Line: 237
 Info (12128): Elaborating entity "Altera_UP_Audio_Bit_Counter" for hierarchy "Audio_Controller:audio|Altera_UP_Audio_In_Deserializer:Audio_In_Deserializer|Altera_UP_Audio_Bit_Counter:Audio_Out_Bit_Counter" File: C:/intelFPGA_lite/18.1/switch-piano/Audio_Controller/Altera_UP_Audio_In_Deserializer.v Line: 159
@@ -1367,7 +1469,7 @@ Info (12133): Instantiated megafunction "Audio_Controller:audio|Audio_Clock:Audi
 Info (12021): Found 1 design units, including 1 entities, in source file db/audio_clock_altpll.v
     Info (12023): Found entity 1: Audio_Clock_altpll File: C:/intelFPGA_lite/18.1/switch-piano/db/audio_clock_altpll.v Line: 29
 Info (12128): Elaborating entity "Audio_Clock_altpll" for hierarchy "Audio_Controller:audio|Audio_Clock:Audio_Clock|altpll:altpll_component|Audio_Clock_altpll:auto_generated" File: c:/intelfpga_lite/18.1/quartus/libraries/megafunctions/altpll.tdf Line: 897
-Info (12128): Elaborating entity "avconf" for hierarchy "avconf:audio_config" File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 126
+Info (12128): Elaborating entity "avconf" for hierarchy "avconf:audio_config" File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 110
 Warning (10230): Verilog HDL assignment warning at avconf.v(68): truncated value with size 32 to match size of target (16) File: C:/intelFPGA_lite/18.1/switch-piano/avconf/avconf.v Line: 68
 Warning (10230): Verilog HDL assignment warning at avconf.v(119): truncated value with size 32 to match size of target (6) File: C:/intelFPGA_lite/18.1/switch-piano/avconf/avconf.v Line: 119
 Warning (10270): Verilog HDL Case Statement warning at avconf.v(131): incomplete case statement has no default case item File: C:/intelFPGA_lite/18.1/switch-piano/avconf/avconf.v Line: 131
@@ -1444,28 +1546,51 @@ Warning (14284): Synthesized away the following node(s):
 Info (276014): Found 1 instances of uninferred RAM logic
     Info (276004): RAM logic "avconf:audio_config|Ram0" is uninferred due to inappropriate RAM size File: C:/intelFPGA_lite/18.1/switch-piano/avconf/avconf.v Line: 131
 Warning (12241): 2 hierarchies have connectivity warnings - see the Connectivity Checks report folder
+Warning (13024): Output pins are stuck at VCC or GND
+    Warning (13410): Pin "VGA_SYNC_N" is stuck at GND File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 25
+    Warning (13410): Pin "VGA_R[0]" is stuck at GND File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 26
+    Warning (13410): Pin "VGA_R[1]" is stuck at GND File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 26
+    Warning (13410): Pin "VGA_R[2]" is stuck at GND File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 26
+    Warning (13410): Pin "VGA_R[3]" is stuck at GND File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 26
+    Warning (13410): Pin "VGA_R[4]" is stuck at GND File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 26
+    Warning (13410): Pin "VGA_R[5]" is stuck at GND File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 26
+    Warning (13410): Pin "VGA_R[6]" is stuck at GND File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 26
+    Warning (13410): Pin "VGA_R[7]" is stuck at GND File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 26
+    Warning (13410): Pin "VGA_B[0]" is stuck at GND File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 26
+    Warning (13410): Pin "VGA_B[1]" is stuck at GND File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 26
+    Warning (13410): Pin "VGA_B[2]" is stuck at GND File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 26
+    Warning (13410): Pin "VGA_B[3]" is stuck at GND File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 26
+    Warning (13410): Pin "VGA_B[4]" is stuck at GND File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 26
+    Warning (13410): Pin "VGA_B[5]" is stuck at GND File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 26
+    Warning (13410): Pin "VGA_B[6]" is stuck at GND File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 26
+    Warning (13410): Pin "VGA_B[7]" is stuck at GND File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 26
+    Warning (13410): Pin "HEX0[4]" is stuck at VCC File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 27
 Info (286030): Timing-Driven Synthesis is running
 Info (17049): 114 registers lost all their fanouts during netlist optimizations.
+Info (144001): Generated suppressed messages file C:/intelFPGA_lite/18.1/switch-piano/output_files/switch_piano.map.smsg
 Info (16010): Generating hard_block partition "hard_block:auto_generated_inst"
     Info (16011): Adding 5 node(s), including 0 DDIO, 1 PLL, 0 transceiver and 0 LCELL
 Warning: RST port on the PLL is not properly connected on instance Audio_Controller:audio|Audio_Clock:Audio_Clock|altpll:altpll_component|Audio_Clock_altpll:auto_generated|generic_pll1. The reset port on the PLL should be connected. If the PLL loses lock for any reason, you might need to manually reset the PLL in order to re-establish lock to the reference clock. File: C:/intelFPGA_lite/18.1/switch-piano/db/audio_clock_altpll.v Line: 62
     Info: Must be connected
-Warning (21074): Design contains 4 input pin(s) that do not drive logic
-    Warning (15610): No output dependent on input pin "KEY[1]" File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 6
-    Warning (15610): No output dependent on input pin "KEY[2]" File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 6
-    Warning (15610): No output dependent on input pin "KEY[3]" File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 6
-    Warning (15610): No output dependent on input pin "AUD_ADCDAT" File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 8
-Info (21057): Implemented 414 device resources after synthesis - the final resource count might be different
+Warning (21074): Design contains 1 input pin(s) that do not drive logic
+    Warning (15610): No output dependent on input pin "AUD_ADCDAT" File: C:/intelFPGA_lite/18.1/switch-piano/switch_piano.v Line: 15
+Info (21057): Implemented 4804 device resources after synthesis - the final resource count might be different
     Info (21058): Implemented 14 input pins
-    Info (21059): Implemented 3 output pins
+    Info (21059): Implemented 46 output pins
     Info (21060): Implemented 4 bidirectional pins
-    Info (21061): Implemented 328 logic cells
+    Info (21061): Implemented 4675 logic cells
     Info (21064): Implemented 64 RAM segments
     Info (21065): Implemented 1 PLLs
-Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 80 warnings
-    Info: Peak virtual memory: 4928 megabytes
-    Info: Processing ended: Fri Nov 20 14:50:08 2026
-    Info: Elapsed time: 00:00:22
-    Info: Total CPU time (on all processors): 00:00:49
+Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 97 warnings
+    Info: Peak virtual memory: 4952 megabytes
+    Info: Processing ended: Fri Nov 27 13:48:21 2026
+    Info: Elapsed time: 00:00:34
+    Info: Total CPU time (on all processors): 00:00:54
+
+
++------------------------------------------+
+; Analysis & Synthesis Suppressed Messages ;
++------------------------------------------+
+The suppressed messages can be found in C:/intelFPGA_lite/18.1/switch-piano/output_files/switch_piano.map.smsg.
 
 
